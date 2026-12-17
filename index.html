@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond the Screen</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Sans+Georgian:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <a class="logo" href="#home">BEYOND THE SCREEN</a>
+  <button id="burger" aria-expanded="false" aria-controls="nav" data-aria="menu">☰</button>
+  <nav id="nav">
+    <a href="#home" data-i18n="home"></a><a href="#about" data-i18n="about"></a><a href="#types" data-i18n="types"></a><a href="#quiz" data-i18n="quizNav"></a><a href="#help" data-i18n="helpNav"></a><a href="#resources" data-i18n="res"></a>
+    <span class="lang" role="group" data-aria="language"><button data-lang="ka">KA</button><button data-lang="en">EN</button><button data-lang="ru">RU</button></span>
+  </nav>
+</header>
+<main>
+  <section id="home" class="hero">
+    <h1 data-i18n="hero"></h1>
+    <p data-i18n="heroText"></p>
+    <p><a class="btn" href="#about" data-i18n="explore"></a> <a class="btn ghost" href="#help" data-i18n="getHelp"></a></p>
+    <div class="bubbles" aria-hidden="true"><span data-i18n="b1"></span><span data-i18n="b2"></span><span data-i18n="b3"></span></div>
+  </section>
+  <section id="about" class="split reveal">
+    <h2 data-i18n="whatT"></h2>
+    <div><p class="big" data-i18n="whatDef"></p><p data-i18n="whatWhere"></p><p data-i18n="whatDiff"></p></div>
+  </section>
+  <section id="types" class="reveal">
+    <h2 data-i18n="typesT"></h2>
+    <div id="cards" class="grid"></div>
+  </section>
+  <section id="quiz" class="reveal">
+    <h2 data-i18n="quizT"></h2>
+    <div id="quizBox" class="panel" aria-live="polite"></div>
+  </section>
+  <section id="help" class="split reveal">
+    <div><h2 data-i18n="alone"></h2><p data-i18n="aloneText"></p><p class="note" data-i18n="fault"></p></div>
+    <ol id="steps"></ol>
+  </section>
+  <section id="resources" class="reveal">
+    <h2 data-i18n="resT"></h2>
+    <p class="note" data-i18n="danger"></p>
+    <div class="grid">
+      <a class="card" target="_blank" rel="noopener" href="https://www.unicef.org/end-violence/how-to-stop-cyberbullying"><b>UNICEF</b><span data-i18n="r1"></span></a>
+      <a class="card" target="_blank" rel="noopener" href="https://www.stopbullying.gov/cyberbullying/what-is-it"><b>StopBullying.gov</b><span data-i18n="r2"></span></a>
+      <a class="card" target="_blank" rel="noopener" href="https://childhelplineinternational.org/"><b>Child Helpline International</b><span data-i18n="r3"></span></a>
+    </div>
+  </section>
+</main>
+<footer><b>BEYOND THE SCREEN</b><p data-i18n="closing"></p><a href="#home" data-i18n="top"></a><p>© 2026</p></footer>
+<dialog id="modal" aria-labelledby="mTitle"><h3 id="mTitle"></h3><p id="mText"></p><p class="note" id="mEx"></p><form method="dialog"><button class="btn" data-i18n="close"></button></form></dialog>
+<script src="script.js"></script>
+</body>
+</html>

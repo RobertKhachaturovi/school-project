@@ -1,57 +1,151 @@
 <!doctype html>
 <html lang="ka">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beyond the Screen</title>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Sans+Georgian:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Beyond the Screen — კიბერბულინგი</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Sans+Georgian:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div id="progress"></div>
-<header>
-  <a class="logo" href="#home">BEYOND THE SCREEN</a>
-  <button id="burger" aria-expanded="false" aria-controls="nav" data-aria="menu">☰</button>
-  <nav id="nav">
-    <a href="#home" data-i18n="home"></a><a href="#about" data-i18n="about"></a><a href="#types" data-i18n="types"></a><a href="#quiz" data-i18n="quizNav"></a><a href="#help" data-i18n="helpNav"></a><a href="#resources" data-i18n="res"></a>
-    <span class="lang" role="group" data-aria="language"><button data-lang="ka">KA</button><button data-lang="en">EN</button><button data-lang="ru">RU</button></span>
-  </nav>
-</header>
-<main>
-  <section id="home" class="hero">
-    <h1 data-i18n="hero"></h1>
-    <p data-i18n="heroText"></p>
-    <p><a class="btn" href="#about" data-i18n="explore"></a> <a class="btn ghost" href="#help" data-i18n="getHelp"></a></p>
-    <div class="bubbles" aria-hidden="true"><span data-i18n="b1"></span><span data-i18n="b2"></span><span data-i18n="b3"></span></div>
-  </section>
-  <section id="about" class="split reveal">
-    <h2 data-i18n="whatT"></h2>
-    <div><p class="big" data-i18n="whatDef"></p><p data-i18n="whatWhere"></p><p data-i18n="whatDiff"></p></div>
-  </section>
-  <section id="types" class="reveal">
-    <h2 data-i18n="typesT"></h2>
-    <div id="cards" class="grid"></div>
-  </section>
-  <section id="quiz" class="reveal">
-    <h2 data-i18n="quizT"></h2>
-    <div id="quizBox" class="panel" aria-live="polite"></div>
-  </section>
-  <section id="help" class="split reveal">
-    <div><h2 data-i18n="alone"></h2><p data-i18n="aloneText"></p><p class="note" data-i18n="fault"></p></div>
-    <ol id="steps"></ol>
-  </section>
-  <section id="resources" class="reveal">
-    <h2 data-i18n="resT"></h2>
-    <p class="note" data-i18n="danger"></p>
-    <div class="grid">
-      <a class="card" target="_blank" rel="noopener" href="https://www.unicef.org/end-violence/how-to-stop-cyberbullying"><b>UNICEF</b><span data-i18n="r1"></span></a>
-      <a class="card" target="_blank" rel="noopener" href="https://www.stopbullying.gov/cyberbullying/what-is-it"><b>StopBullying.gov</b><span data-i18n="r2"></span></a>
-      <a class="card" target="_blank" rel="noopener" href="https://childhelplineinternational.org/"><b>Child Helpline International</b><span data-i18n="r3"></span></a>
-    </div>
-  </section>
-</main>
-<footer><b>BEYOND THE SCREEN</b><p data-i18n="closing"></p><a href="#home" data-i18n="top"></a><p>© 2026</p></footer>
-<dialog id="modal" aria-labelledby="mTitle"><h3 id="mTitle"></h3><p id="mText"></p><p class="note" id="mEx"></p><form method="dialog"><button class="btn" data-i18n="close"></button></form></dialog>
-<script src="script.js"></script>
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div id="progress"></div>
+  <header>
+    <a class="logo" href="#home">BEYOND THE SCREEN</a>
+    <button id="burger" aria-expanded="false" aria-controls="nav" data-aria="menu">☰</button>
+    <nav id="nav">
+      <a href="#home" data-i18n="home"></a>
+      <a href="#about" data-i18n="about"></a>
+      <a href="#effects" data-i18n="effectsNav"></a>
+      <a href="#types" data-i18n="types"></a>
+      <a href="#recognize" data-i18n="recognizeNav"></a>
+      <a href="#quiz" data-i18n="quizNav"></a>
+      <a href="#help" data-i18n="helpNav"></a>
+      <a href="#prevention" data-i18n="preventionNav"></a>
+      <a href="#resources" data-i18n="res"></a>
+      <span class="lang" role="group" data-aria="language"><button data-lang="ka">KA</button><button
+          data-lang="en">EN</button><button data-lang="ru">RU</button></span>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow" data-i18n="eyebrow"></p>
+      <h1 data-i18n="hero"></h1>
+      <p class="lead" data-i18n="heroText"></p>
+      <p class="lead" data-i18n="heroText2"></p>
+      <p><a class="btn" href="#about" data-i18n="explore"></a> <a class="btn ghost" href="#help"
+          data-i18n="getHelp"></a></p>
+      <div class="stats reveal" id="stats"></div>
+      <div class="bubbles" aria-hidden="true"><span data-i18n="b1"></span><span data-i18n="b2"></span><span
+          data-i18n="b3"></span><span data-i18n="b4"></span></div>
+    </section>
+
+    <section id="about" class="split reveal">
+      <div>
+        <h2 data-i18n="whatT"></h2>
+        <p class="tagline" data-i18n="aboutTag"></p>
+      </div>
+      <div class="prose">
+        <p class="big" data-i18n="whatDef"></p>
+        <p data-i18n="whatWhere"></p>
+        <p data-i18n="whatDiff"></p>
+        <p data-i18n="whatLegal"></p>
+        <p data-i18n="whatRepeat"></p>
+      </div>
+    </section>
+
+    <section id="effects" class="reveal section-alt">
+      <h2 data-i18n="effectsT"></h2>
+      <p class="section-intro" data-i18n="effectsIntro"></p>
+      <div id="effectsGrid" class="grid trio"></div>
+      <blockquote class="quote" data-i18n="effectsQuote"></blockquote>
+    </section>
+
+    <section id="types" class="reveal">
+      <h2 data-i18n="typesT"></h2>
+      <p class="section-intro" data-i18n="typesIntro"></p>
+      <div id="cards" class="grid"></div>
+    </section>
+
+    <section id="recognize" class="split reveal section-alt">
+      <div>
+        <h2 data-i18n="signsT"></h2>
+        <p class="section-intro" data-i18n="signsIntro"></p>
+        <ul id="signsList" class="checklist"></ul>
+      </div>
+      <div>
+        <h2 data-i18n="mythsT"></h2>
+        <p class="section-intro" data-i18n="mythsIntro"></p>
+        <div id="myths" class="myth-stack"></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="reveal">
+      <h2 data-i18n="quizT"></h2>
+      <p class="section-intro" data-i18n="quizIntro"></p>
+      <div id="quizBox" class="panel" aria-live="polite"></div>
+    </section>
+
+    <section id="help" class="reveal section-alt">
+      <div class="split help-split">
+        <div>
+          <h2 data-i18n="alone"></h2>
+          <p data-i18n="aloneText"></p>
+          <p data-i18n="aloneText2"></p>
+          <p class="note" data-i18n="fault"></p>
+          <div class="bystander-box">
+            <h3 data-i18n="bystanderT"></h3>
+            <p data-i18n="bystanderIntro"></p>
+            <ul id="bystanderList" class="checklist"></ul>
+          </div>
+        </div>
+        <div>
+          <h3 class="steps-title" data-i18n="stepsT"></h3>
+          <ol id="steps"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="prevention" class="reveal">
+      <h2 data-i18n="preventionT"></h2>
+      <p class="section-intro" data-i18n="preventionIntro"></p>
+      <div id="preventionGrid" class="grid trio"></div>
+      <p class="pledge" data-i18n="pledge"></p>
+    </section>
+
+    <section id="resources" class="reveal section-alt">
+      <h2 data-i18n="resT"></h2>
+      <p class="section-intro" data-i18n="resIntro"></p>
+      <p class="note" data-i18n="danger"></p>
+      <div class="grid">
+        <a class="card link-card" target="_blank" rel="noopener"
+          href="https://www.unicef.org/end-violence/how-to-stop-cyberbullying"><b>UNICEF</b><span
+            data-i18n="r1"></span></a>
+        <a class="card link-card" target="_blank" rel="noopener"
+          href="https://www.stopbullying.gov/cyberbullying/what-is-it"><b>StopBullying.gov</b><span
+            data-i18n="r2"></span></a>
+        <a class="card link-card" target="_blank" rel="noopener" href="https://childhelplineinternational.org/"><b>Child
+            Helpline International</b><span data-i18n="r3"></span></a>
+      </div>
+    </section>
+  </main>
+  <footer><b>BEYOND THE SCREEN</b>
+    <p data-i18n="closing"></p>
+    <p data-i18n="closing2"></p><a href="#home" data-i18n="top"></a>
+    <p>© 2026</p>
+  </footer>
+  <dialog id="modal" aria-labelledby="mTitle">
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+    <p class="modal-detail" id="mDetail"></p>
+    <p class="note" id="mEx"></p>
+    <form method="dialog"><button class="btn" data-i18n="close"></button></form>
+  </dialog>
+  <script src="script.js"></script>
 </body>
+
 </html>
